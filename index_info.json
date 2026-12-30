@@ -1,0 +1,9 @@
+{
+  "type": "BM25 (Okapi), sparse matrix",
+  "k1": 1.5,
+  "b": 0.75,
+  "documents": 50000,
+  "vocabulary": 9917,
+  "indexing_time_s": 0.827,
+  "size_MB": 5.86
+}

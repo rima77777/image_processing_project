@@ -1,0 +1,11 @@
+metric,value
+Recall@1,0.72
+Precision@1,0.72
+Recall@3,0.86
+Precision@3,0.7233333333333334
+Recall@5,0.91
+Precision@5,0.7020000000000001
+Recall@10,0.94
+Precision@10,0.677
+MRR,0.8013730158730158
+latency_ms,5.839598178863525
